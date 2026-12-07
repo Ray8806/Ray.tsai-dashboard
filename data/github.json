@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T02:19:09.748Z",
+  "generated_at": "2026-12-07T02:31:08.024Z",
   "user": "Ray8806",
   "weeks": 12,
   "public_repos": 7,
   "followers": 0,
-  "activity_total": 168,
+  "activity_total": 162,
   "days": {
     "2026-11-23": 3,
     "2026-11-20": 31,
@@ -14,8 +14,7 @@
     "2026-11-17": 7,
     "2026-11-16": 27,
     "2026-11-13": 13,
-    "2026-11-12": 7,
-    "2026-11-05": 6
+    "2026-11-12": 7
   },
   "languages": [
     {
@@ -45,7 +44,7 @@
       "url": "https://github.com/Ray8806/Ray.tsai-dashboard",
       "desc": null,
       "lang": "JavaScript",
-      "pushed_at": "2026-12-05T02:53:37Z"
+      "pushed_at": "2026-12-06T02:19:26Z"
     },
     {
       "name": "DevOps-Engineer-learning",
