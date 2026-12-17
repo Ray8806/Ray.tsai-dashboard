@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:03:08.865Z",
+  "generated_at": "2026-12-17T01:47:12.955Z",
   "page_url": "https://ray-tsai.betteruptime.com/",
   "state": "operational",
   "resources": [
@@ -8,10 +8,6 @@
       "status": "operational",
       "availability": 1,
       "days": [
-        {
-          "day": "2026-09-18",
-          "status": "not_monitored"
-        },
         {
           "day": "2026-09-19",
           "status": "not_monitored"
@@ -366,6 +362,10 @@
         },
         {
           "day": "2026-12-16",
+          "status": "operational"
+        },
+        {
+          "day": "2026-12-17",
           "status": "operational"
         }
       ]
